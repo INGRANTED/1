@@ -1,0 +1,8 @@
+{
+  "webhook": "https://discord.com/api/webhooks/....",
+  "pass": "01965035977",
+  "name": "BLACK.zip",
+  "id": "1",
+  "cmd": "collect",
+  "args": ""
+}
